@@ -1,50 +1,85 @@
-# Welcome to your Expo app 👋
+# LibreRead — Cross-Platform Ebook Reader
 
-This is an [Expo](https://expo.dev) project created with [`create-expo-app`](https://www.npmjs.com/package/create-expo-app).
+**LibreRead** is a modern, feature-rich ebook reader built with React Native and Node.js. It leverages the Gutendex API to provide users with access to thousands of classic literary works, featuring a seamless offline reading experience and social community features.
 
-## Get started
+## 🚀 Features
 
-1. Install dependencies
+* **Vast Library:** Instant access to the Gutendex API catalog.
+* **Smart Reading:** "Continue Reading" progress tracking and customizable reader settings (font size, themes).
+* **Offline Support:** Full offline download capabilities and metadata caching.
+* **Community & Social:** Share thoughts, quotes, and recommendations with other readers in real-time.
+* **Cross-Platform Sync:** Persistent user libraries backed by MongoDB.
 
-   ```bash
-   npm install
-   ```
+---
 
-2. Start the app
+## 🛠️ Tech Stack
 
-   ```bash
-    npx expo start
-   ```
+### Frontend
 
-In the output, you'll find options to open the app in a
+* **React Native / Expo:** For a native look and feel on Android & iOS.
+* **File-based Routing:** Utilizing Expo Router for modern navigation.
+* **Caching:** Efficient local storage for offline content.
 
-- [development build](https://docs.expo.dev/develop/development-builds/introduction/)
-- [Android emulator](https://docs.expo.dev/workflow/android-studio-emulator/)
-- [iOS simulator](https://docs.expo.dev/workflow/ios-simulator/)
-- [Expo Go](https://expo.dev/go), a limited sandbox for trying out app development with Expo
+### Backend
 
-You can start developing by editing the files inside the **app** directory. This project uses [file-based routing](https://docs.expo.dev/router/introduction).
+* **Node.js & Express:** Robust RESTful API architecture.
+* **MongoDB:** NoSQL database for flexible content persistence and user data.
+* **Gutendex API:** External integration for public domain ebook sourcing.
 
-## Get a fresh project
+---
 
-When you're ready, run:
+## 📸 Screenshots
 
+| Home & Progress | Book Details | Social Feed | Reader Settings |
+| --- | --- | --- | --- |
+|  |  |  |  |
+
+---
+
+## ⚙️ Setup & Installation
+
+### Prerequisites
+
+* Node.js (LTS)
+* Expo Go app on your physical device or an Android/iOS emulator.
+
+### Local Development
+
+1. **Clone the repository:**
 ```bash
-npm run reset-project
+git clone https://github.com/your-username/LibreRead.git
+cd LibreRead
+
 ```
 
-This command will move the starter code to the **app-example** directory and create a blank **app** directory where you can start developing.
 
-## Learn more
+2. **Install dependencies:**
+```bash
+npm install
 
-To learn more about developing your project with Expo, look at the following resources:
+```
 
-- [Expo documentation](https://docs.expo.dev/): Learn fundamentals, or go into advanced topics with our [guides](https://docs.expo.dev/guides).
-- [Learn Expo tutorial](https://docs.expo.dev/tutorial/introduction/): Follow a step-by-step tutorial where you'll create a project that runs on Android, iOS, and the web.
 
-## Join the community
+3. **Environment Setup:**
+Create a `.env` file in the root directory (refer to `.env.example`) and add your backend connection string:
+```env
+BACKEND_URL=your_api_url_here
 
-Join our community of developers creating universal apps.
+```
 
-- [Expo on GitHub](https://github.com/expo/expo): View our open source platform and contribute.
-- [Discord community](https://chat.expo.dev): Chat with Expo users and ask questions.
+
+4. **Start the application:**
+```bash
+npx expo start
+
+```
+
+
+
+---
+
+## 🤝 Contact
+
+**Jude Moses** [LinkedIn](https://www.google.com/search?q=your-linkedin-link) | [Portfolio](https://www.google.com/search?q=your-portfolio-link) | [Email](mailto:your-email@example.com)
+
+---
